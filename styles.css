@@ -1,0 +1,245 @@
+/* Kleuren en fonts */
+:root {
+  --goud: #D4AF37;
+  --zwart: #222;
+  --grijs: #555;
+  --wit: #fff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--wit);
+  color: var(--zwart);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--zwart);
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+p {
+  font-size: 1.1rem;
+  color: var(--grijs);
+}
+
+section {
+  padding: 4rem 10%;
+}
+
+/* Hero met parallax */
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.529), rgba(0, 0, 0, 0.358)), 
+              url('background.jpg') center/cover no-repeat;
+  background-attachment: fixed; /* Parallax effect */
+  text-align: center;
+  padding: 8rem 10% 6rem;
+}
+
+.hero h1{
+  color: white;
+  width: 60vw;
+  margin-left: 10vw;
+}
+.hero h1 span {
+  color: var(--goud);
+}
+
+.hero p{
+  color: white;
+  width: 60vw;
+  margin-left: 10vw;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--goud);
+  color: var(--wit);
+  padding: 0.8rem 1.6rem;
+  border-radius: 2rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn2 {
+  display: inline-block;
+  background: var(--wit);
+  color: var(--goud);
+  padding: 0.8rem 1.6rem;
+  border-radius: 2rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #b8962f;
+  transform: translateY(-2px);
+}
+
+.btn2:hover {
+  background: #EBEBEB;
+  transform: translateY(-2px);
+}
+
+/* Diensten */
+.diensten-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* altijd 3 kolommen */
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.dienst {
+  border: 1px solid #eee;
+  padding: 2rem;
+  border-radius: 1rem;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.dienst:hover {
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  border-color: var(--goud);
+}
+
+.dienst h3 {
+  color: var(--goud);
+  margin-bottom: 1rem;
+}
+
+/* Responsiveness voor mobiel */
+@media (max-width: 900px) {
+  .diensten-grid {
+    grid-template-columns: repeat(2, 1fr); /* tablets → 2 per rij */
+  }
+}
+
+@media (max-width: 600px) {
+  .diensten-grid {
+    grid-template-columns: 1fr; /* mobiel → 1 per rij */
+  }
+}
+
+/* Waarom */
+.usp-list {
+  list-style: none;
+  padding: 0;
+}
+
+.usp-list li {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.usp-list li::before {
+  content: "✓";
+  color: var(--goud);
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+/* Call to Action */
+.cta {
+  background:var(--goud);
+  color: var(--zwart);
+  text-align: center;
+  padding: 6rem 10%;
+}
+
+.cta h2 {
+  color: var(--zwart);
+  margin-bottom: 1rem;
+}
+
+.cta p {
+  color: var(--zwart);
+  margin-bottom: 2rem;
+}
+
+/* Scroll Animatie */
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.cirkel {
+  width: 30vw;
+  height: 30vw;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #D4AF37;
+  margin-right: 100px;
+  margin-bottom: 50px;
+}
+
+.cirkel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.intro{
+  display: flex;
+  background-color:#FBF8EE
+}
+
+.kolom{
+  display: flex;
+}
+
+.background{
+  background-color:#FBF8EE
+}
+
+.centreren{
+  text-align: center;
+}
+
+.crazylemon{
+  background-color: var(--zwart);
+  padding: 0.3rem 10% !important;
+}
+
+.afsluiter{
+  color: white
+}
+
+.afsluiter a{
+  color: white !important;
+}
+
+.reviews-list{
+  background-color: var(--goud);
+  margin-left: 5vw;
+  border-radius: 2rem;
+  padding-right: 2vw;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  color: white;
+}
